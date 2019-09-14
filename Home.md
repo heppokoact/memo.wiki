@@ -1,3 +1,4 @@
 # 技術
-## 設計方法論
+## 開発・設計方法論
+### DDD
 [[Domain-Driven Design]]
