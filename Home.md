@@ -3,6 +3,9 @@
 ### DDD
 [[Domain-Driven Design 読書メモ]]
 
+### Scrum
+[[SCRUM BOOT CAMP THE BOOK 読書メモ]]
+
 ## コーディング
 [[リーダブルコード 読書メモ]]
 
