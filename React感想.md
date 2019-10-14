@@ -16,7 +16,7 @@ Typescriptでやっているが、lintが厳しくて辛い。
 # hooks
 ## 値の共有
 hooks内で使用している値をhooksを利用する側から使用したくなった場合はどうするのが良いのか？  
-→親コンポーネントがuseStateしてpropsで渡していく？死ねる。
+→親コンポーネントがuseStateしてpropsで渡していくか、contextで渡す。
 
 ## 副作用の実行
 useEffectに指定した関数はrenderのたびに実行されるし、なんならクリーンアップ関数も毎回実行される。  
