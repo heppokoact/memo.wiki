@@ -9,9 +9,10 @@ docker-compose build <コンテナ名>
 
 ```
 docker-compose up -d --no-depth --force-recreate <コンテナ名>
+```
 
-* --no-depth
+* --no-depth  
 リンクしているコンテナは対象外。
 
-* --force-recrete
+* --force-recrete  
 イメージから再起動する。これをつけないとサスペンドしたコンテナを再起動。
