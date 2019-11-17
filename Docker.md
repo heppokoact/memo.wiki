@@ -8,11 +8,11 @@ docker-compose build <コンテナ名>
 ## 特定コンテナのみ再読み込み
 
 ```
-docker-compose up -d --no-depth --force-recreate <コンテナ名>
+docker-compose up -d --no-deps --force-recreate <コンテナ名>
 ```
 
-* --no-depth  
-リンクしているコンテナは対象外。
+* --no-deps  
+依存コンテナは対象外。
 
 * --force-recrete  
 イメージから再起動する。これをつけないとサスペンドしたコンテナを再起動。
