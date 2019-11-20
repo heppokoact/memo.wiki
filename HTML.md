@@ -1,3 +1,11 @@
+# theme-color
+
+```
+<meta name="theme-color" content="#000000">
+```
+
+スマホブラウザ等に対し画面上部のバーの色を指定できる。
+
 # OGP(Open Graph Protocol)
 
 FacebookやtwitterなどSNSでシェアする際に表示する情報を指示できる。
