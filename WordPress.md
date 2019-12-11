@@ -9,4 +9,4 @@
 | WP Total Hacks | よくある拡張のセット |
 | Simple Map | レスポンシブ対応のGoogleMap |
 | Jetpack | 様々な拡張機能を一気に導入できる |
-
+| Contact Form 7 | お問い合わせフォーム |
