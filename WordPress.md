@@ -11,3 +11,5 @@
 | Jetpack | 様々な拡張機能を一気に導入できる |
 | Contact Form 7 | お問い合わせフォーム |
 | Advanced Automatic Update | メジャーアップデートやプラグインのアップデートも自動化できる |
+| SiteGuard WP Plugin | ログイン周りのセキュリティ強化 |
+
