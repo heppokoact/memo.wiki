@@ -12,4 +12,9 @@
 | Contact Form 7 | お問い合わせフォーム |
 | Advanced Automatic Update | メジャーアップデートやプラグインのアップデートも自動化できる |
 | SiteGuard WP Plugin | ログイン周りのセキュリティ強化 |
+| WP Mail SMTP | SMTPの設定を行う |
 
+
+## メール
+
+デフォルトではWPはlocalhostのSMTPサーバーを使用しようとする。SMTPサーバーが他にある場合はWP Mail SMTPプラグインで設定する。
