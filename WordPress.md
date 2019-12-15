@@ -19,7 +19,13 @@
 
 デフォルトではWPはlocalhostのSMTPサーバーを使用しようとする。SMTPサーバーが他にある場合はWP Mail SMTPプラグインで設定する。
 
-## バージョン管理
+## デバッグ
+
+```wp-config.php
+define('WP_DEBUG', true);
+```
+
+# バージョン管理
 
 WPは下記の理由で単純にバージョン管理をすることができない。
 
