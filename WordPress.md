@@ -21,7 +21,8 @@
 
 ## デバッグ
 
-```wp-config.php
+```php
+// wp-config.php
 define('WP_DEBUG', true);
 ```
 
