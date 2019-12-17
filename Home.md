@@ -28,7 +28,3 @@
 
 ## API
 [[GoogleMap]]
-
-# その他
-## モチベーション
-[[Word of Wisdom]]
