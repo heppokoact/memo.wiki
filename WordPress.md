@@ -43,14 +43,18 @@ define('WP_DEBUG', true);
 | add_action | 指定した関数をアクションフックに登録する。 | |
 | language_attributes | htmlタグのlang属性を出力する。 | |
 | bloginfo | 引数で指定したサイトの情報を表示する。 | 'charset' |
+| add_theme_support | 様々な機能をテーマに追加する。 | 'title-tag' |
 
 ## フック
 
 ### アクションフック
 
+https://wpdocs.osdn.jp/%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3_API/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%95%E3%83%83%E3%82%AF%E4%B8%80%E8%A6%A7#.E4.B8.80.E8.88.AC.E7.9A.84.E3.83.AA.E3.82.AF.E3.82.A8.E3.82.B9.E3.83.88.E4.B8.AD.E3.81.AB.E5.AE.9F.E8.A1.8C.E3.81.95.E3.82.8C.E3.82.8B.E3.82.A2.E3.82.AF.E3.82.B7.E3.83.A7.E3.83.B3
+
 | フック名 | 説明 |
 | ---- | ---- |
 | wp_enqueue_scripts | このフック内でJSやCSSの読み込みを行うことが推奨される。ハンドル名を指定することで重複読み込みの回避のメリットがある。 |
+| after_setup_theme | テーマの初期化を行う。add_theme_support()はここで呼ぶべき。 |
 
 # バージョン管理
 
