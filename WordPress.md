@@ -57,6 +57,31 @@ define('WP_DEBUG', true);
 | wp_enqueue_scripts | このフック内でJSやCSSの読み込みを行うことが推奨される。ハンドル名を指定することで重複読み込みの回避のメリットがある。 |
 | after_setup_theme | テーマの初期化を行う。add_theme_support()はここで呼ぶべき。 |
 
+# 記事一覧
+
+## 基本
+
+```php
+<?php if (have_posts()) { ?>
+  <?php while (have_posts()) { ?>
+    <?php the_post(); ?>
+  <?php } ?>
+<?php } ?>
+```
+
+## the系関数
+
+| 関数名 | 説明 |
+| ---- | ---- |
+| the_title | |
+| the_permalink ||
+| the_category | 引数に区切り文字を指定 |
+| the_tags | 引数を指定せずとも区切り文字が入る |
+| the_date | 投稿日を出力するが、同一日の投稿が複数あると２つ目からは何も出力しない |
+| get_the_date | 普通に投稿日を出力する。引数にフォーマットを取る（省略可） |
+
+get_the系関数はechoしないとHTMLに出力されない。
+
 # バージョン管理
 
 WPは下記の理由で単純にバージョン管理をすることができない。
