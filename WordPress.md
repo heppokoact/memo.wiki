@@ -43,9 +43,10 @@ define('WP_DEBUG', true);
 | add_action | 指定した関数をアクションフックに登録する。 | |
 | language_attributes | htmlタグのlang属性を出力する。 | |
 | bloginfo | 引数で指定したサイトの情報を表示する。 | 'charset', 'name', 'description' |
-| add_theme_support | 様々な機能をテーマに追加する。 | 'title-tag' |
+| add_theme_support | 様々な機能をテーマに追加する。 | 'title-tag', 'post-thumbnails' |
 | body_class | CSSによる装飾のためにbodyタグ用のclass属性を追加する。 ||
 | get_theme_file_uri | テーマフォルダのパスを取得する。 ||
+| add_image_size | 画像の大きさを登録する。 ||
 
 ## フック
 
