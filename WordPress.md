@@ -45,6 +45,7 @@ define('WP_DEBUG', true);
 | bloginfo | 引数で指定したサイトの情報を表示する。 | 'charset', 'name', 'description' |
 | add_theme_support | 様々な機能をテーマに追加する。 | 'title-tag' |
 | body_class | CSSによる装飾のためにbodyタグ用のclass属性を追加する。 ||
+| get_theme_file_uri | テーマフォルダのパスを取得する。 ||
 
 ## フック
 
@@ -79,6 +80,7 @@ define('WP_DEBUG', true);
 | the_tags | 引数を指定せずとも区切り文字が入る |
 | the_date | 投稿日を出力するが、同一日の投稿が複数あると２つ目からは何も出力しない |
 | get_the_date | 普通に投稿日を出力する。引数にフォーマットを取る（省略可） |
+| the_posts_pagination | |
 
 get_the系関数はechoしないとHTMLに出力されない。
 
