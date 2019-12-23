@@ -88,6 +88,28 @@ define('WP_DEBUG', true);
 
 get_the系関数はechoしないとHTMLに出力されない。
 
+## メニュー
+
+```php
+register_nav_menus(array(
+  'global' => 'Global Menu'
+));
+```
+物理名 => 表示名 の形式でメニューを定義。  
+メニューに何を表示するかは外観→メニューで設定。
+
+```php
+// 'global'にメニューが登録されているかどうか
+<?php if (has_nav_menu('global')) { ?>
+  <?php wp_nav_menu(array(
+    'theme_location' => 'global',
+    'menu_id' => 'global-menu',  // メニューのタグのID
+    'container' => 'nav'  // div or nav
+    'container_class' => 'global-nav'  // コンテナのclass属性
+  )); ?>
+<?php } ?>
+```
+
 # バージョン管理
 
 WPは下記の理由で単純にバージョン管理をすることができない。
