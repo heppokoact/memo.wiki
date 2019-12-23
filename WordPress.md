@@ -58,6 +58,7 @@ define('WP_DEBUG', true);
 | ---- | ---- |
 | wp_enqueue_scripts | このフック内でJSやCSSの読み込みを行うことが推奨される。ハンドル名を指定することで重複読み込みの回避のメリットがある。 |
 | after_setup_theme | テーマの初期化を行う。add_theme_support()はここで呼ぶべき。 |
+| widgets_init | |
 
 # 記事一覧
 
@@ -107,6 +108,26 @@ register_nav_menus(array(
     'container' => 'nav'  // div or nav
     'container_class' => 'global-nav'  // コンテナのclass属性
   )); ?>
+<?php } ?>
+```
+
+## サイドバー
+
+名前はサイドバーだが、サイドに有る必要はない。
+
+```php
+function my_widgets_init() {
+  register_sidebar(array(
+    'name' => 'Sidebar',
+    'id' => 'sidebar'
+  ));
+}
+add_action('widgets_init', 'my_widgets_init');
+```
+
+```php
+<?php if (is_active_sidebar('sidebar')) { ?>
+  <?php dynamic_sidebar('sidebar'); ?>
 <?php } ?>
 ```
 
