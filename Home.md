@@ -24,7 +24,7 @@
 ## ツール
 [[Git]]  
 [[Docker]]  
-[[VSCode]]
+[[VSCode]]  
 [[Vim]]
 
 ## API
