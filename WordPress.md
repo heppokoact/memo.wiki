@@ -76,6 +76,7 @@ define('WP_DEBUG', true);
 
 | 関数名 | 説明 |
 | ---- | ---- |
+| the_post | 次の投稿を読み込む |
 | the_title | |
 | the_permalink ||
 | the_category | 引数に区切り文字を指定 |
@@ -85,6 +86,7 @@ define('WP_DEBUG', true);
 | the_posts_pagination | |
 | the_post_thumbnail | アイキャッチ画像を出力する |
 | has_post_thumbnail | アイキャッチ画像があるかどうかチェックする |
+| the_content | 本文を出力する |
 
 
 get_the系関数はechoしないとHTMLに出力されない。
