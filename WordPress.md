@@ -135,6 +135,65 @@ add_action('widgets_init', 'my_widgets_init');
 <?php } ?>
 ```
 
+## テンプレート
+
+### テンプレート階層
+
+表示するページの種類によって使用するテンプレートが異なっており、予め定められた優先順位でテンプレートを検索して使用する。
+index.phpは他のすべてのテンプレートが見つからなかった場合に使用される。
+
+### テンプレートパーツ
+
+複数のページで使い回せるよう切り出した部品。特にheader.php, footer.php, sidebar.phpは専用の呼び出し関数get_header(), get_footer(), get_sidebar()がある。
+
+## 個別ページ
+
+個別ページも一覧ページと同様にループのコードが必要。
+
+```php
+<?php while (have_posts()) { ?>
+  <?php the_post(); ?>
+<?php } ?>
+```
+
+## コメント
+
+テンプレート呼び出し側
+
+```php
+
+<?php 
+// コメントが許可されているまたは１つ以上のコメントが投稿されている
+if (comments_open() || get_comments_number() {
+  comments_themplate();
+} 
+?>
+```
+
+テンプレート
+
+```php
+// パスワード入力を必要とする投稿では、パスワード未入力状態ではコメントを表示しない
+<?php
+if (post_password_required()) {
+  return;
+}
+?>
+
+<?php if (have_comments()) { ?>
+  <?php
+    wp_list_comments(array(
+      'avatar_size' => 130
+    ));
+  ?>
+?>
+
+// コメントが許可されていれば
+<?php if (comments_open()) { ?>
+  <?php comment_form(); ?>
+<?php } ?>
+```
+
 # バージョン管理
 
 WPは下記の理由で単純にバージョン管理をすることができない。
