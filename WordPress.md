@@ -87,6 +87,7 @@ define('WP_DEBUG', true);
 | the_post_thumbnail | アイキャッチ画像を出力する |
 | has_post_thumbnail | アイキャッチ画像があるかどうかチェックする |
 | the_content | 本文を出力する |
+| the_author_posts_link | 投稿者名を出力し、それをその投稿者の全投稿へのリンクにする |
 
 
 get_the系関数はechoしないとHTMLに出力されない。
