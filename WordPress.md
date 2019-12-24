@@ -83,7 +83,8 @@ define('WP_DEBUG', true);
 | the_tags | 引数を指定せずとも区切り文字が入る |
 | the_date | 投稿日を出力するが、同一日の投稿が複数あると２つ目からは何も出力しない |
 | get_the_date | 普通に投稿日を出力する。引数にフォーマットを取る（省略可） |
-| the_posts_pagination | |
+| the_posts_pagination | 一覧ページ用のページャ |
+| the_post_pagination | 個別ページ用の前へ次へ |
 | the_post_thumbnail | アイキャッチ画像を出力する |
 | has_post_thumbnail | アイキャッチ画像があるかどうかチェックする |
 | the_content | 本文を出力する |
