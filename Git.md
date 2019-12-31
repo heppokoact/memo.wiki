@@ -1,3 +1,10 @@
+# 初期化
+
+```git
+git config user.name "heppokoact"
+git config user.email "heppokoact@gmail.com"
+```
+
 # git操作
 
 ## URLのリモートリポジトリを追加する
