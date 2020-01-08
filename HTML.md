@@ -36,6 +36,8 @@ crossorigin="anonymous"の場合は認証情報を送信しない。その結果
 crossorigin="use-credencials"の場合は認証情報を送信する。  
 認証情報というのはセッションクッキーの情報。
 
+https://github.com/vaadin/flow/issues/6560
+
 ## safariの場合
 
 linkタグやscriptタグでもcrossorigin属性を設定しないとそのリソースの取得をブロックし、下記のようなメッセージをコンソールに出力する。
