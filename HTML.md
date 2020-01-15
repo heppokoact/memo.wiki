@@ -45,3 +45,16 @@ linkタグやscriptタグでもcrossorigin属性を設定しないとそのリ�
 ```
 Blocked https://... from asking for credentials because it is a cross-origin request.
 ```
+
+# viewport
+
+```html
+<meta name="viewport" content="width=device-width,initial-scale=1">
+```
+
+viewportを使用すると、画面の描画がwidthで指定した幅で行われるようになる。document.documentElement.clientWidthが実際の端末の幅にかかわらずwidthで指定した幅を返すようになるし、メディアクエリもwidthで指定した幅で動作する。もしこの幅が端末の幅と異なる場合、描画結果を拡大・縮小したものが画面に表示される。  
+スマホの場合はwidth=device-widthとしていても実際の端末の幅ではなく、360とか580といったスマホっぽい数字を返すとのこと。
+
+## 参考
+
+[もう逃げない。HTMLのviewportをちゃんと理解する - Qiita](https://qiita.com/ryounagaoka/items/045b2808a5ed43f96607)
