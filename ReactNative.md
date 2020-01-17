@@ -5,6 +5,10 @@
 
 Imageコンポーネントはスタイルでサイズを指定しないと表示することができない。実際の運用ではDimensionsなどのAPIを利用して画面幅を取得し、画像を表示する。
 
+## Buttonコンポーネントのスタイル
+
+Buttonコンポーネントには原則スタイルを設定できない。スタイルを設定したい場合はButtonの代わりにTouchableOpacityを使用し、子要素にImage等任意の見た目になるものを指定すること。
+
 # 問題
 
 ## pod install中にInstalling glog (0.3.5)でこける
