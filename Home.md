@@ -35,6 +35,9 @@
 [[アプリ開発]]
 [[ReactNative]]
 
+## Unix
+[[Unix]]
+
 # デザイン
 [[デザイン]]
 [[Photoshop]]
