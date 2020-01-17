@@ -1,0 +1,10 @@
+
+
+# 参考サイト
+
+[react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
+
+# 参考書籍
+
+[Amazon.co.jp： React NativeとExpoで作るiOS・Androidアプリ開発入門 - これ一冊でストアリリースまで進める本格的入門書 - 1/3 eBook: ナカノヒトシ: Kindleストア](https://www.amazon.co.jp/React-Native%E3%81%A8Expo%E3%81%A7%E4%BD%9C%E3%82%8BiOS%E3%83%BBAndroid%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA%E5%85%A5%E9%96%80-%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%82%B9%E3%83%88%E3%82%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%BE%E3%81%A7%E9%80%B2%E3%82%81%E3%82%8B%E6%9C%AC%E6%A0%BC%E7%9A%84%E5%85%A5%E9%96%80%E6%9B%B8-1-3-ebook/dp/B07L95K78R/ref=pd_aw_sbs_351_1/357-8502241-8640545?_encoding=UTF8&pd_rd_i=B07L95K78R&pd_rd_r=81e59200-e5af-429a-bef6-9a247163d107&pd_rd_w=icpZn&pd_rd_wg=uIpR0&pf_rd_p=aeee4cf9-9af8-43b4-b05c-0ae7c82d9d5e&pf_rd_r=413QV2HAAB04AQRKZP0Q&psc=1&refRID=413QV2HAAB04AQRKZP0Q)  
+[#1人チーム本 ノウハウなしでも1人でなんとかなる React Native - BOOTH](https://booth.pm/ja/items/1315573)  
