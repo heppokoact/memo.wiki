@@ -5,6 +5,12 @@
 
 Imageコンポーネントはスタイルでサイズを指定しないと表示することができない。実際の運用ではDimensionsなどのAPIを利用して画面幅を取得し、画像を表示する。
 
+# 問題
+
+## pod install中にInstalling glog (0.3.5)でこける
+
+[pod install fails due to glog · Issue #25561 · facebook/react-native](https://github.com/facebook/react-native/issues/25561)
+
 # 参考サイト
 
 [react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
