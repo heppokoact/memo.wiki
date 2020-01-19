@@ -15,6 +15,15 @@ Buttonコンポーネントには原則スタイルを設定できない。ス�
 
 [pod install fails due to glog · Issue #25561 · facebook/react-native](https://github.com/facebook/react-native/issues/25561)
 
+## Objects are not valid as a React child
+
+```js
+// 誤
+<TextInput onChange={...}>
+// 正
+<TextInput onChangeText={...}>
+```
+
 # 参考サイト
 
 [react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
