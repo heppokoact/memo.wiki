@@ -30,6 +30,12 @@
 - contextで渡す。
 - Reduxなどのstoreを導入する。
 
+### 参考
+
+[State Management with React Hooks — No Redux or Context API](https://medium.com/javascript-in-plain-english/state-management-with-react-hooks-no-redux-or-context-api-8b3035ceecf8)
+[State management using only React Hooks - LogRocket Blog](https://blog.logrocket.com/state-management-using-only-react-hooks/)
+[philippguertler/react-hook-shared-state: A simple way to create shared state using the hook API from React.](https://github.com/philippguertler/react-hook-shared-state)
+
 ## 副作用の実行
 useEffectに指定した関数はrenderのたびに実行されるし、なんならクリーンアップ関数も毎回実行される。  
 →第2引数に指定した値が変化しなければ副作用及びクリーンアップは実行されない。空配列を渡せば各1度だけ実行されるようにできる。
