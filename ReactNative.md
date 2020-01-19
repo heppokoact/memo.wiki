@@ -24,6 +24,11 @@ Buttonコンポーネントには原則スタイルを設定できない。ス�
 <TextInput onChangeText={...}>
 ```
 
+## &lt;Text&gt;にborderBottomColorが当たらない
+
+バグ？&lt;View&gt;で囲ってそっちに指定すればOK。  
+なお、borderBottomWidthの方は当たる。borderColorなら当たるが、これはborderWidth専用っぽい。
+
 # 参考サイト
 
 [react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
