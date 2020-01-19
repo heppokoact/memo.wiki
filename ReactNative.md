@@ -9,6 +9,10 @@ Imageコンポーネントはスタイルでサイズを指定しないと表示
 
 Buttonコンポーネントには原則スタイルを設定できない。スタイルを設定したい場合はButtonの代わりにTouchableOpacityを使用し、子要素にImage等任意の見た目になるものを指定すること。
 
+## widthのautoと100%の違い
+
+autoはコンテンツの幅になる。100%は親要素の幅になる。
+
 # 問題
 
 ## pod install中にInstalling glog (0.3.5)でこける
