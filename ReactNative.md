@@ -13,6 +13,10 @@ Buttonコンポーネントには原則スタイルを設定できない。ス�
 
 autoはコンテンツの幅になる。100%は親要素の幅になる。
 
+## WebViewのスタイル
+
+WebViewにはwidth, heightが効かない。Viewで囲ってそっちに指定すれば良い。
+
 # 問題
 
 ## pod install中にInstalling glog (0.3.5)でこける
