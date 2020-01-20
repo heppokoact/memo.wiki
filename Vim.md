@@ -21,3 +21,15 @@
 
 「"」は無名レジスタを表す。  
 0はyank専用のレジスタ、1〜9は削除用のレジスタで、削除した順番に並んでいる。
+
+# 問題
+
+## rootだと文字化けする
+
+ログインユーザーの場合は文字化けしないが、rootだと文字化けすることがある。.vimrcに文字コードの設定をすれば直る。
+
+```
+set encoding=utf-8
+set fileencodings=iso-2022-jp,euc-jp,sjis,utf-8
+set fileformats=unix,dos,mac
+```
