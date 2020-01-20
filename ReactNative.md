@@ -13,6 +13,11 @@ Buttonコンポーネントには原則スタイルを設定できない。ス�
 
 autoはコンテンツの幅になる。100%は親要素の幅になる。
 
+## TextにborderBottomColorが当たらない
+
+バグ？Viewで囲ってそっちに指定すればOK。  
+なお、borderBottomWidthの方は当たる。borderColorなら当たるが、これはborderWidth専用っぽい。
+
 ## WebViewのスタイル
 
 WebViewにはwidth, heightが効かない。Viewで囲ってそっちに指定すれば良い。
@@ -31,11 +36,6 @@ WebViewにはwidth, heightが効かない。Viewで囲ってそっちに指定�
 // 正
 <TextInput onChangeText={...}>
 ```
-
-## &lt;Text&gt;にborderBottomColorが当たらない
-
-バグ？&lt;View&gt;で囲ってそっちに指定すればOK。  
-なお、borderBottomWidthの方は当たる。borderColorなら当たるが、これはborderWidth専用っぽい。
 
 # 参考サイト
 
