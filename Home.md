@@ -27,6 +27,7 @@
 [[Docker]]  
 [[VSCode]]  
 [[Vim]]
+[[ImageMagick]]
 
 ## API
 [[GoogleMap]]
