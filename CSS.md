@@ -32,3 +32,25 @@ transformすると現在の位置からずらしたり、回転させたり、�
 ## 位置や長さをJavascriptで取得する場合
 
 getBoundingClientRect()で取得すると、効果を与えた後の位置や長さが取得される。
+
+# tips
+
+## 三角形を作る
+
+```html
+<span class="hoge">
+  aaa
+</span>
+```
+```css
+.hoge:after {
+  content: '';
+  border-width: 30px 10px 0 0;
+  border-color: transparent #000 transparent transparent;
+  border-style: solid;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+```
+borderの境目（上記例の場合はtopとrightの境目）は斜めになる。それを利用して三角形の斜辺とする。
