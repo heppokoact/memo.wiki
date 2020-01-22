@@ -1,4 +1,12 @@
 
+# コンポーネント
+
+## DatePciker
+
+DatePcikerはAndroidとiOSでコンポーネントが違う。その辺をラップしたサードパーティのコンポーネントもある。
+
+[クロスプラットフォーム対応のDateTimePicker - Qiita](https://qiita.com/kkenya/items/12e77fa2c3cf9a258479)
+
 # 注意事項
 
 ## Imageコンポーネントの表示
