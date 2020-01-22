@@ -107,6 +107,7 @@ useEffect(() => someFunction(), []);
 # 参考サイト
 
 [react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
+[React Native 一問一答 - Qiita](https://qiita.com/gonta616/items/59ca174ca5068a805a18)
 
 # 参考書籍
 
