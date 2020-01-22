@@ -3,7 +3,8 @@
 
 ## DatePciker
 
-DatePcikerはAndroidとiOSでコンポーネントが違う。その辺をラップしたサードパーティのコンポーネントもある。
+DatePcikerはAndroidとiOSでコンポーネントが違う。その辺をラップしたサードパーティのコンポーネントもある。  
+公式のコンポーネントはピッカーがダイレクトに埋め込まれるが、サードパーティのコンポーネントはモーダルになる。モーダルのほうが使い勝手は良さげ。
 
 [クロスプラットフォーム対応のDateTimePicker - Qiita](https://qiita.com/kkenya/items/12e77fa2c3cf9a258479)
 
