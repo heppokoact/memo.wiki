@@ -75,6 +75,35 @@ WebViewにはwidth, heightが効かない。Viewで囲ってそっちに指定�
 <TextInput onChangeText={...}>
 ```
 
+## destroy is not a function
+
+下記のようにすると発生する。
+
+```js
+useEffect(async () => {
+    // 何らかの処理
+}, []);
+```
+
+useEffectに与えている関数はアンマウント時のクリーンアップ処理に使う関数を戻すべき（または戻り値なしにすべき）であるが、asyncすると実際にはPromiseが戻り値になるため、エラーが発生する。対処法は下記の通り。
+
+```js
+async function someFunction() {
+    // 何らかの処理
+}
+useEffect(() => {
+    someFunction();
+}, []);
+```
+
+ついうっかり下記のようにすると戻り値がPromiseになるので注意すること。
+
+```js
+useEffect(() => someFunction(), []);
+```
+
+[TypeError: func.apply is not a function / Uncaught TypeError: destroy is not a function · Issue #14838 · facebook/react](https://github.com/facebook/react/issues/14838)
+
 # 参考サイト
 
 [react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
