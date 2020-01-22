@@ -14,39 +14,39 @@
 
 ## 言語
 [[PHP]]  
-[[HTML]]
-[[CSS]]
+[[HTML]]  
+[[CSS]]  
 
 ## ライブラリ・FW
 [[React]]  
 [[細かいの]]  
-[[WordPress]]
+[WordPress](https://github.com/heppokoact/wordpress-study/wiki)  
 
 ## ツール
 [[Git]]  
 [[Docker]]  
 [[VSCode]]  
-[[Vim]]
-[[ImageMagick]]
+[[Vim]]  
+[[ImageMagick]]  
 
 ## API
-[[GoogleMap]]
+[[GoogleMap]]  
 
 ## アプリ開発
-[[アプリ開発]]
-[[ReactNative]]
+[[アプリ開発]]  
+[[ReactNative]]  
 
 ## Unix
-[[Unix]]
+[[Unix]]  
 
 # デザイン
-[[デザイン]]
-[[Photoshop]]
+[[デザイン]]  
+[[Photoshop]]  
 
 # 業務
 
-[[記事まとめ]]
+[[記事まとめ]]  
 
 # 英語
 
-[[English]]
+[[English]]  
