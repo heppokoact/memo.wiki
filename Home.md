@@ -21,6 +21,8 @@
 [[React]]  
 [[細かいの]]  
 [WordPress](https://github.com/heppokoact/wordpress-study/wiki)  
+[[ReactNative]]  
+[[Ionic]]
 
 ## ツール
 [[Git]]  
@@ -34,7 +36,6 @@
 
 ## アプリ開発
 [[アプリ開発]]  
-[[ReactNative]]  
 
 ## Unix
 [[Unix]]  
