@@ -1,4 +1,11 @@
 
+# コマンド
+
+## カレントディレクトリの*.jpgをresizedディレクトリに幅360pxにリサイズして出力する
+
+```
+magick mogrify -path resized -resize 360x *.jpg
+```
 
 # Tips
 
