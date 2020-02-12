@@ -17,6 +17,20 @@ convert border.gif -gravity South \
 
 [Cutting and Bordering -- IM v6 Examples](https://www.imagemagick.org/Usage/crop/#trim)
 
+## 最後のレイヤーだけを抜きたいが、PSDのキャンバス上の位置関係は保ちたい
+
+```sh
+hoge.psd +clone ( -clone 0 -alpha transparent ) +swap -delete 0--3 -coalesce -compose src-over -composite 
+```
+
+- +cloneで最後のレイヤーを複製し、画像シーケンスの最後に追加
+- -clone 0で全レイヤーを合成した画像を複製
+- (...)で特定の画像のみを加工
+- -alpha transparentで画像全体の透明度を完全に透明にする
+- +swapで画像シーケンスの最後の2つの順番を入れ替え
+- -delete 0--3で0番目から-3番目の画像を削除
+
+
 # 罠
 
 ## trimのアルゴリズム
