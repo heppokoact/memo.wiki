@@ -30,6 +30,7 @@
 [[VSCode]]  
 [[Vim]]  
 [[ImageMagick]]  
+[[OpenCV]]  
 
 ## API
 [[GoogleMap]]  
