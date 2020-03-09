@@ -54,3 +54,9 @@ getBoundingClientRect()で取得すると、効果を与えた後の位置や長
 }
 ```
 borderの境目（上記例の場合はtopとrightの境目）は斜めになる。それを利用して三角形の斜辺とする。
+
+# アニメーション
+
+| site | url |
+| ---- | ---- |
+| イージング・バウンスの確認 | https://cubic-bezier.com/ |
