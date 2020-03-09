@@ -58,3 +58,15 @@ viewportを使用すると、画面の描画がwidthで指定した幅で行わ�
 ## 参考
 
 [もう逃げない。HTMLのviewportをちゃんと理解する - Qiita](https://qiita.com/ryounagaoka/items/045b2808a5ed43f96607)
+
+# Cookie
+
+## Secureディレクティブについて
+
+SecureディレクティブをつけたCookieはhttps接続の場合にのみサーバーに送信される。httpでもサーバーからローカルには送信されることに注意。
+
+## サブドメイン間でCookieを共有
+
+```
+;domain=example.com
+```

@@ -21,6 +21,9 @@
 [[React]]  
 [[細かいの]]  
 [WordPress](https://github.com/heppokoact/wordpress-study/wiki)  
+[[ReactNative]]  
+[[Ionic]]
+[[Laravel]]
 
 ## ツール
 [[Git]]  
@@ -28,13 +31,13 @@
 [[VSCode]]  
 [[Vim]]  
 [[ImageMagick]]  
+[[OpenCV]]  
 
 ## API
 [[GoogleMap]]  
 
 ## アプリ開発
 [[アプリ開発]]  
-[[ReactNative]]  
 
 ## Unix
 [[Unix]]  
@@ -50,3 +53,6 @@
 # 英語
 
 [[English]]  
+
+# 開発環境
+[[Mac]]  

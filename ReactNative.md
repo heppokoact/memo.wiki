@@ -28,6 +28,15 @@
 
 - Reduxは必要ない。必要になるほど複雑なアプリはむしろReactNativeには向いていないかも。
 
+# コンポーネント
+
+## DatePciker
+
+DatePcikerはAndroidとiOSでコンポーネントが違う。その辺をラップしたサードパーティのコンポーネントもある。  
+公式のコンポーネントはピッカーがダイレクトに埋め込まれるが、サードパーティのコンポーネントはモーダルになる。モーダルのほうが使い勝手は良さげ。
+
+[クロスプラットフォーム対応のDateTimePicker - Qiita](https://qiita.com/kkenya/items/12e77fa2c3cf9a258479)
+
 # 注意事項
 
 ## Imageコンポーネントの表示
@@ -66,9 +75,40 @@ WebViewにはwidth, heightが効かない。Viewで囲ってそっちに指定�
 <TextInput onChangeText={...}>
 ```
 
+## destroy is not a function
+
+下記のようにすると発生する。
+
+```js
+useEffect(async () => {
+    // 何らかの処理
+}, []);
+```
+
+useEffectに与えている関数はアンマウント時のクリーンアップ処理に使う関数を戻すべき（または戻り値なしにすべき）であるが、asyncすると実際にはPromiseが戻り値になるため、エラーが発生する。対処法は下記の通り。
+
+```js
+async function someFunction() {
+    // 何らかの処理
+}
+useEffect(() => {
+    someFunction();
+}, []);
+```
+
+ついうっかり下記のようにすると戻り値がPromiseになるので注意すること。
+
+```js
+useEffect(() => someFunction(), []);
+```
+
+[TypeError: func.apply is not a function / Uncaught TypeError: destroy is not a function · Issue #14838 · facebook/react](https://github.com/facebook/react/issues/14838)
+
 # 参考サイト
 
 [react-native初学者が学習を始める前に知っておくべき6のtips - Qiita](https://qiita.com/kaba/items/03053d3b9ab356e00557)  
+[React Native 一問一答 - Qiita](https://qiita.com/gonta616/items/59ca174ca5068a805a18)
+[React Native開発を1年ぐらいやって得たことのまとめ（プロジェクトの始め方・追加でやっておいたほうが良いこと） - Qiita](https://qiita.com/mk2/items/39586beea71920a07af4)
 
 # 参考書籍
 
