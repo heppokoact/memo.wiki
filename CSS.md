@@ -84,3 +84,10 @@ getBoundingClientRect()で取得すると、効果を与えた後の位置や長
 }
 ```
 borderの境目（上記例の場合はtopとrightの境目）は斜めになる。それを利用して三角形の斜辺とする。
+
+
+# 罠
+
+## 子要素のmarginが親要素からはみ出る
+
+親要素にborder, margin, padding, overflow:hiddenのいずれかが指定されていなければそうなる。
