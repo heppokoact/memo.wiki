@@ -106,3 +106,28 @@ borderの境目（上記例の場合はtopとrightの境目）は斜めになる
 
 ### max-width:100%の画像がはみ出す
 
+```html
+<div class="outer">
+  <div class="inner">
+    <img src="https://via.placeholder.com/1000x500" />
+  </div>
+</div>
+```
+```css
+.outer {
+  width: 300px;
+  display: flex;
+  border: 1px solid #aa0000;
+}
+
+.inner {
+  border: 1px solid #aa0000;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+```
+
+flex下ではimgが親要素の幅を認識しないようだ。imgにwidth: 100%;を追加すれば解決する。
