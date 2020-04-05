@@ -98,3 +98,11 @@ borderの境目（上記例の場合はtopとrightの境目）は斜めになる
 ## 子要素のmarginが親要素からはみ出る
 
 親要素にborder, margin, padding, overflow:hiddenのいずれかが指定されていなければそうなる。
+
+
+# IE11
+
+## flex
+
+### max-width:100%の画像がはみ出す
+
