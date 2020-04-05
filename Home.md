@@ -33,8 +33,8 @@
 [[ImageMagick]]  
 [[OpenCV]]  
 
-## API
-[[GoogleMap]]  
+## API・サービス
+[[API]]  
 
 ## アプリ開発
 [[アプリ開発]]  
