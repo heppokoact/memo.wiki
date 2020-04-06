@@ -16,6 +16,7 @@
 [[PHP]]  
 [[HTML]]  
 [[CSS]]  
+[[Javascript]]
 
 ## ライブラリ・FW
 [[React]]  
