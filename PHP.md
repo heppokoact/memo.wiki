@@ -1,5 +1,7 @@
 # 罠
+
 ## XMLから配列への変換
+
 ```php
 json_decode(json_encode(simplexml_load_string($xml)), true);
 ```
@@ -25,7 +27,31 @@ json_decode(json_encode(simplexml_load_string($xml)), true);
 ```
 simplexml_load_stringだけして要素をXPathで取り出すのが幸せかもしれない。
 
+
+## 参照渡しの変数を使用すると配列の末尾がその1個前と同じになる
+
+### 事象
+
+```php
+$numbers = [1, 2, 3];
+foreach ($numbers as &$number) {
+  $number *= 2;
+}
+foreach ($numbers as $number) {
+  echo $number;
+}
+```
+上記コードの結果は、2, 4, 4である。
+
+### 理由
+
+phpはifやforがスコープを持たないため、&$numberは1個目のforeach外でも有効であり、$numbersの3番目と同じ参照を持っている。  
+従って、$numberへの代入は同時に$numbersの3番目が参照する値も書き換えることになる。  
+そして2個目のforeachはループのつど$numberへの代入を行い、最後に$numberへの代入を行った値、すなわち$numbersの2番目が$numbersの3番目から参照されることになる。
+
+
 # docker
+
 ## xdebug
 
 ```Dockerfile
