@@ -23,9 +23,9 @@
 [[細かいの]]  
 [WordPress](https://github.com/heppokoact/wordpress-study/wiki)  
 [[ReactNative]]  
-[[Ionic]]
-[[Laravel]]
-[[OAuth]]
+[[Ionic]]  
+[[Laravel]]  
+[[OAuth]]  
 
 ## ツール
 [[Git]]  
